@@ -1,0 +1,1 @@
+NewCity Anthropology conduct 'transformation of creation lexical methodology, literacy of creation transformation' chronological subsistence scripture biblical gospel.
